@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Ladder duels against a uniform hidden level: verification code"
+authors:
+  - family-names: Mirzavaziri
+    given-names: Madjid
+    affiliation: "Ferdowsi University of Mashhad"
+version: "1.0"
+license: MIT
+repository-code: "https://github.com/mirzavaziri/uniform-guessing-duel"
+keywords:
+  - dueling games
+  - step strategies
+  - optimal stopping
+  - quantization
+  - golden ratio

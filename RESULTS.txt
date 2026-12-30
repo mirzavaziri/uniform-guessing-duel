@@ -1,0 +1,67 @@
+
+== The duel, k = 1: the law P = 1 - (1+U)^-2 on [0, 3/4]  (0.0 s)
+PASS  F(p) = (1-p)^(-1/2) - 1, f(p) = (1/2)(1-p)^(-3/2), and 2(1-p) f(p) = 1 + F(p) on [0, 3/4)
+PASS  F(3/4) = 1 and P = 1 - (1+U)^-2 has distribution function F
+PASS  the formula for Pi(s) gives 0 for s <= 3/4 and -2(s - 3/4) beyond   [max error 3.3e-16]
+PASS  direct integration of the duel payoff against the law agrees   [max error 1.5e-15]
+PASS  limit s -> 0: 1 - 2 int_0^1 F = 1 - 2(1/4 + 1/4) = 0
+
+== No pure equilibrium: shifting a ladder up beats it  (0.1 s)
+PASS  the shifted copy of j/(k+1) and of random pure ladders (top point below 1) wins, k <= 5
+PASS  k = 2, shift e = 0.001 of (1/3, 2/3): payoff k/(k+1) - 2k e = 2/3 - 0.004   [0.662667]
+
+== The candidate for general k: linear system, support ends  (0.1 s)
+PASS  k = 1: the support ends at b_k = 1 - 1/(2(k+1)) = 0.75   [b = [0.75]]
+PASS  k = 2: the support ends at b_k = 1 - 1/(2(k+1)) = 0.833333   [b = [0.54695, 0.83333]]
+PASS  k = 3: the support ends at b_k = 1 - 1/(2(k+1)) = 0.875   [b = [0.41615, 0.66021, 0.875]]
+PASS  k = 4: the support ends at b_k = 1 - 1/(2(k+1)) = 0.9   [b = [0.33334, 0.53292, 0.72817, 0.9]]
+PASS  k = 5: the support ends at b_k = 1 - 1/(2(k+1)) = 0.916666   [b = [0.27778, 0.44445, 0.61077, 0.77348, 0.91667]]
+PASS  k = 6: the support ends at b_k = 1 - 1/(2(k+1)) = 0.928571   [b = [0.2381, 0.38096, 0.52382, 0.66637, 0.80584, 0.92857]]
+PASS  k = 7: the support ends at b_k = 1 - 1/(2(k+1)) = 0.9375   [b = [0.20833, 0.33333, 0.45834, 0.58334, 0.70808, 0.83011, 0.9375]]
+PASS  k = 2: b = (1 - e/6, 5/6)
+PASS  k = 3: b = [0.41615, 0.66021, 0.875] (to 5 decimals)   [[0.416153, 0.660215, 0.875]]
+PASS  k = 4: b = [0.33334, 0.53292, 0.72817, 0.9] (to 5 decimals)   [[0.333343, 0.532923, 0.728172, 0.9]]
+PASS  the game's tabulated support ends for k = 1..5 agree (1e-9)
+PASS  every w_j is strictly decreasing on [0, 1] (each u_j a genuine increasing curve), k <= 7
+PASS  w_1(0) = 1 and the ranges abut: w_j(1) = w_{j+1}(0), k <= 7
+PASS  the curves solve w_j' = w_{j+1} - w_j (j >= 2) and w_1' = -2(w_1 - w_2)/(1+U)
+
+== The conjecture, numerically: the best pure deviation against the candidate on a grid  (0.4 s)
+PASS  k = 1: largest gain of a pure ladder on the grid of mesh 1/200, 1/400, 1/800 is below 1e-4   [2.66e-08, 2.79e-08, 2.85e-08]
+PASS  k = 2: largest gain of a pure ladder on the grid of mesh 1/200, 1/400, 1/800 is below 1e-4   [3.30e-06, 1.15e-06, 1.63e-07]
+PASS  k = 3: largest gain of a pure ladder on the grid of mesh 1/200, 1/400, 1/800 is below 1e-4   [8.45e-06, 2.34e-06, 6.04e-07]
+PASS  k = 4: largest gain of a pure ladder on the grid of mesh 1/200, 1/400, 1/800 is below 1e-4   [1.28e-05, 3.77e-06, 6.70e-07]
+PASS  k = 5: largest gain of a pure ladder on the grid of mesh 1/200, 1/400, 1/800 is below 1e-4   [1.64e-05, 4.43e-06, 1.40e-06]
+INFO  gain at mesh 1/200 over gain at mesh 1/800, k = [1, 2, 3, 4, 5]: 0.9, 20.2, 14.0, 19.2, 11.7
+PASS  k = 2: ladders on the support of the candidate pay about 0 (direct average over U)   [-3.8e-08, -3.3e-08, -3.0e-08]
+PASS  k = 2: the equally spaced ladder (1/3, 2/3) loses against the candidate   [-0.0060]
+
+== Alone against nature: one round  (14.5 s)
+PASS  S(x) <= a c^2 with a = k/(2(k+1)), equality at x_j = 1 - (k+1-j)c/(k+1); 300 random ladders each, k <= 6
+PASS  c = 1: the ladder j/(k+1) scores k/(2(k+1)), the fraction k/(k+1) of the informed 1/2
+
+== Alone against nature: the recursion and the table for k = 3  (14.5 s)
+PASS  k = 3, n = 1: W(n, q) for q = 1, 2, 3, recursion [0.375, 0.375, 0.375] / grid of mesh 1/60 [0.375, 0.375, 0.375]   [computed [0.375, 0.375, 0.375] / [0.375, 0.375, 0.375]]
+PASS  k = 3, n = 2: W(n, q) for q = 1, 2, 3, recursion [0.5215, 0.75, 0.75] / grid of mesh 1/60 [0.5214, 0.75, 0.75]   [computed [0.5215, 0.75, 0.75] / [0.5214, 0.75, 0.75]]
+PASS  k = 3, n = 3: W(n, q) for q = 1, 2, 3, recursion [0.6074, 0.9732, 1.125] / grid of mesh 1/60 [0.6072, 0.973, 1.125]   [computed [0.6074, 0.9732, 1.125] / [0.6072, 0.973, 1.125]]
+PASS  k = 3, n = 4: W(n, q) for q = 1, 2, 3, recursion [0.6652, 1.124, 1.3948] / grid of mesh 1/60 [0.6651, 1.1237, 1.3946]   [computed [0.6652, 1.124, 1.3948] / [0.6651, 1.1237, 1.3946]]
+PASS  k = 2: grid values lie below the recursion, by less than 5e-4   [max difference 2.2e-04]
+PASS  k = 3: grid values lie below the recursion, by less than 3e-4   [max difference 2.7e-04]
+PASS  k = 4: grid values lie below the recursion, by less than 5e-4   [max difference 2.9e-04]
+PASS  0 < sigma_1(n) <= sigma_2(n) <= ... <= 1, nonincreasing in n (k <= 7, q <= 6, n <= 300)
+PASS  one round on the grid of mesh 1/60 attains a c^2 when the optimal ladder lies on the grid
+
+== Alone against nature: asymptotics, the golden ratio  (14.6 s)
+PASS  y_1 = 1, y_2 = (1+sqrt 5)/2, y_3 = (1+sqrt(7+2 sqrt 5))/2 ~ 2.1935, y_4 ~ 2.7498, y_5 ~ 3.2949   [[1.0, 1.618, 2.1935, 2.7498, 3.2949]]
+PASS  k = 7, n = 2*10^5: a n sigma_q(n) = 0.9999, 1.6179, 2.1934, 2.7496, 3.2946   [[0.9999, 1.6179, 2.1934, 2.7496, 3.2946]]
+PASS  the distance of each rung from 1 with two pages over that with one page tends to the golden ratio (k = 1, 2, 5)
+PASS  1 - W(n,1) = (2/n)(1 + 1/k)(1 + o(1)) and W(n,q) = q - 2(k+1)/(kn) sum y_i + o(1/n) (k = 1, 3, 7)
+PASS  y_q - q/2 - (1/4) ln q at q = 2000000 is 0.3232 (C = 0.3232...)
+
+== The game's own values  (16.1 s)
+PASS  golden ratio: sigma_2(n)/sigma_1(n) for k = 2, n = 10^5, within 1e-4
+PASS  season round with sigma = 0.6, k = 2: the optimal ladder is worth (2/6) 0.6^2
+
+Not rerun here: the races with a fixed number of rounds (matrix games on grids down to mesh 1/320), and the conjecture search at mesh 1/1600.
+
+46 checks, 46 passed, 0 failed, 16 s

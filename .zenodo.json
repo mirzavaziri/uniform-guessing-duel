@@ -1,0 +1,11 @@
+{
+  "title": "Ladder duels against a uniform hidden level: verification code",
+  "upload_type": "software",
+  "version": "1.0",
+  "description": "A level T is uniform on [0, 1]; each player commits to k points and scores the largest of them not above T. The script checks the closed-form equilibrium of the one-point duel (support [0, 3/4]), solves the linear system of the comonotone candidate equilibrium for k up to 7 and checks that its support ends at 1 - 1/(2(k+1)) and its first values, searches a grid for profitable pure deviations against the candidate for k up to 5, and for the solo problem against nature with n rounds and q pages checks the one-round optimum, the recursion and its table for k = 3 against a direct grid search, and the asymptotic constants y_q, including the golden ratio.",
+  "creators": [
+    {"name": "Mirzavaziri, Madjid", "affiliation": "Ferdowsi University of Mashhad"}
+  ],
+  "license": "MIT",
+  "keywords": ["dueling games", "step strategies", "optimal stopping", "quantization", "golden ratio"]
+}
