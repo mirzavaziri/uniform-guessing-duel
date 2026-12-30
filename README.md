@@ -1,5 +1,7 @@
 # Ladder duels against a uniform hidden level
 
+Archived version: [doi:10.5281/zenodo.25810599](https://doi.org/10.5281/zenodo.25810599).
+
 A level `T` is drawn uniformly from `[0, 1]`. A *ladder* is a list of `k` points committed in advance; its score is
 the largest of its points not above `T` (0 if there is none).
 

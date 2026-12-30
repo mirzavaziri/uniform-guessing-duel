@@ -8,6 +8,7 @@ authors:
 version: "1.0"
 license: MIT
 repository-code: "https://github.com/mirzavaziri/uniform-guessing-duel"
+doi: "10.5281/zenodo.25810599"
 keywords:
   - dueling games
   - step strategies
